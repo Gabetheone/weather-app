@@ -1,38 +1,103 @@
-.App {
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+  sans-serif;
+  background: radial-gradient(circle at top, #38c992, #4781f5);
+  color: #000000;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: #f7b5e3;
+  padding: 2rem;
+  border-radius: 1.25rem;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.6);
+  width: 100%;
+  max-width: 420px;
+  border: 1px solid #1f2937;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.6rem;
+}
+
+.form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.form input {
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.6rem;
+  border: 1px solid #374151;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.form input::placeholder {
+  color: #6b7280;
+}
+
+.form button {
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.6rem;
+  border: none;
+  background: #2563eb;
+  color: #f9fafb;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.form button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.form button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.error {
+  color: #fb7185;
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.weather-result {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #1f2937;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.weather-result h2 {
+  margin-bottom: 0.25rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.temp {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0.25rem 0;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.feels {
+  font-size: 0.95rem;
+  color: #333333;
+  margin-bottom: 0.4rem;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.desc {
+  font-size: 1rem;
+  text-transform: capitalize;
 }
